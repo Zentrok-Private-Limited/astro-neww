@@ -3,7 +3,7 @@
  *
  * Every place the company name appears in the site reads from here, and these
  * values are driven by environment variables so the whole site can be rebranded
- * by editing `.env.local` (see NEXT_PUBLIC_COMPANY_* keys). The placeholder
+ * by editing `.env.local` (see NEXT_PUBLIC_COMPANY_* keys). The placeholdergit switch -c main
  * brand name is "tester".
  */
 
