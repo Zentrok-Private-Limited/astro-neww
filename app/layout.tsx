@@ -1,19 +1,20 @@
 import type { Metadata, Viewport } from 'next';
-import { Playfair_Display, Inter } from 'next/font/google';
+import { Cormorant_Garamond, Plus_Jakarta_Sans } from 'next/font/google';
 import { company } from '@/lib/company';
 import ClientLayout from './ClientLayout';
 import './globals.css';
 import FloatingCTA from "@/components/floatingCTA";
 
-const playfair = Playfair_Display({
+const cormorant = Cormorant_Garamond({
+  weight: ['400', '500', '600', '700'],
   subsets: ['latin'],
-  variable: '--font-playfair',
+  variable: '--font-cormorant',
   display: 'swap',
 });
 
-const inter = Inter({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  variable: '--font-inter',
+  variable: '--font-jakarta',
   display: 'swap',
 });
 
@@ -37,11 +38,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`light ${playfair.variable} ${inter.variable}`}>
+    <html lang="en" className={`light ${cormorant.variable} ${jakarta.variable}`}>
       <body className="bg-background font-sans antialiased">
-        <ClientLayout>{children}
-
-        </ClientLayout>
+        <ClientLayout>{children}</ClientLayout>
         <FloatingCTA />
       </body>
     </html>

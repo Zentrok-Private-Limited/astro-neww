@@ -78,54 +78,55 @@ export default function poojaServicesPage() {
       />
 
       {/* pooja services */}
-      <section className="relative overflow-hidden py-24">
-  {/* Background Decoration */}
-  <div className="absolute inset-0 -z-10 bg-linear-to-b from-secondary/30 via-background to-background" />
-
-  <div className="mx-auto max-w-7xl px-6">
+     <section className="relative overflow-hidden border-b border-primary/15 bg-background py-20 sm:py-28">
+  <div className="mx-auto max-w-7xl px-6 lg:px-8">
     <SectionHeading
       eyebrow="Explore Categories"
-      title="Find a ritual with meaning"
-      description="Browse our ceremony collection by occasion, deity, festival or intention, then send us the details so we can help you prepare."
+      title="Choose a ceremony that feels personal"
+      description="Explore rituals for milestones, wellbeing, devotion and new beginnings — each arranged with practical details and priest-led care."
     />
 
-    <div className="mt-16 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+    {/* 3-Column Grid with Taller Images */}
+    <div className="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
       {poojaServicesCategories.map((category) => (
         <Link
           key={category.title}
           href={category.href}
-          className="group overflow-hidden rounded-3xl border border-primary/10 bg-card shadow-sm transition-all duration-500 hover:-translate-y-2 hover:border-primary/20 hover:shadow-2xl"
+          className="group relative flex flex-col justify-between overflow-hidden rounded-[28px] border border-amber-500/20 bg-card/70 p-4 backdrop-blur-md transition-all duration-500 hover:-translate-y-2 hover:border-amber-500/40 hover:bg-card hover:shadow-2xl hover:shadow-amber-500/10"
         >
-          {/* Image */}
-          <div className="relative h-64 overflow-hidden">
+          {/* Inner Frame Ring */}
+          <div className="pointer-events-none absolute inset-0 rounded-[28px] ring-1 ring-inset ring-amber-500/10 transition-colors duration-500 group-hover:ring-amber-500/30" />
+
+          {/* Taller Frame Image (h-64 sm:h-72) */}
+          <div className="relative h-64 w-full overflow-hidden rounded-[20px] sm:h-72">
             <Image
               src={category.image}
               alt={category.title}
               fill
-              className="object-cover transition-transform duration-700 group-hover:scale-110"
+              className="object-cover transition-transform duration-700 ease-out group-hover:scale-108"
             />
 
-            {/* Overlay */}
-            <div className="absolute inset-0 bg-linear-to-t from-black/80 via-primary/25 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent" />
 
-
-            {/* Title on Image */}
-            <div className="absolute bottom-6 left-6 right-6">
-              <h3 className="font-serif text-3xl font-semibold text-white">
+            <div className="absolute bottom-5 left-5 right-5 z-10 flex flex-col gap-1.5">
+              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-300 drop-shadow-sm">
+                Sacred Ritual
+              </span>
+              <h3 className="font-serif text-3xl font-medium tracking-wide text-white drop-shadow-md">
                 {category.title}
               </h3>
             </div>
           </div>
 
-          {/* Content */}
-          <div className="p-7">
-            <p className="text-sm leading-7 text-muted-foreground">
+          {/* Card Body Content */}
+          <div className="flex flex-1 flex-col justify-between p-5 pt-4">
+            <p className="line-clamp-2 text-base font-light leading-relaxed text-muted-foreground">
               {category.description}
             </p>
 
-            <div className="mt-6 flex items-center gap-2 font-semibold text-primary transition-all group-hover:gap-3">
-              Explore Category
-              <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
+            <div className="mt-6 flex items-center justify-between border-t border-amber-500/15 pt-4 text-sm font-medium text-amber-600 transition-colors duration-300 group-hover:text-amber-500 dark:text-amber-400">
+              <span className="font-serif text-lg tracking-wider">Explore Category</span>
+              <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
             </div>
           </div>
         </Link>
