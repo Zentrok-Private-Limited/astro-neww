@@ -9,14 +9,14 @@ import { Button } from "@/components/ui/button"
 
 const slides = [
   {
-    image: "/images/slide1.png",
+    image: "/images/slider1.png",
     title: "Make space for prayer, wherever you are",
     subtitle:
       "Arrange a live Hindu ceremony with trusted priests, clear guidance, and the warmth of your own home at the center of it all.",
     label: "Live Online Ceremonies",
   },
   {
-    image: "/images/slide2.png",
+    image: "/images/slider2.png",
     title: "Be part of a temple ritual from anywhere",
     subtitle:
       "Send your sankalp to a sacred temple and join the offering live, with regular updates shared back to your family.",
@@ -125,7 +125,6 @@ export function HomeHero() {
 
           <div className="flex flex-col gap-4 pt-4 sm:flex-row sm:items-center">
             <Button
-              asChild
               size="lg"
               className="rounded-full bg-white px-8 py-6 text-sm font-semibold text-black shadow-lg transition-all duration-300 hover:bg-amber-400 hover:text-black"
             >
