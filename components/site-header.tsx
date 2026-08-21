@@ -79,7 +79,6 @@ export function SiteHeader() {
 
           {/* Primary CTA */}
           <Button
-            asChild
             size="sm"
             className="hidden rounded-full bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 px-6 py-5 text-xs font-semibold uppercase tracking-wider text-amber-950 shadow-[0_0_20px_rgba(245,158,11,0.25)] transition-all duration-300 hover:scale-[1.02] hover:shadow-[0_0_25px_rgba(245,158,11,0.45)] sm:inline-flex"
           >
@@ -138,7 +137,6 @@ export function SiteHeader() {
               </Link>
 
               <Button
-                asChild
                 className="w-full rounded-xl bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 py-6 text-xs font-semibold uppercase tracking-wider text-amber-950 shadow-md"
               >
                 <Link href="/booking" onClick={() => setOpen(false)}>Book a pooja</Link>

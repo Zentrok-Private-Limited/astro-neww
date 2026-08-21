@@ -44,13 +44,13 @@ const poojaCategories = [
     title: "Festivals & Milestones",
     subtitle: "Mark the moments your family remembers",
     image: "/images/festival.webp",
-    link: "/health-healing",
+    link: "/festivals-occasions",
   },
   {
     title: "Stillness & Devotion",
     subtitle: "Create a little more room for prayer",
     image: "/images/peace.webp",
-    link: "/health-healing",
+    link: "/peace-growth",
   },
 ];
 
@@ -175,6 +175,16 @@ export default function HomePage() {
         </Link>
       ))}
     </div>
+    {/* Explore All Poojas */}
+    <div className="mt-8 flex justify-center">
+      <Link
+        href="/allpoojas"
+        className="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-3 text-sm font-semibold text-white shadow-md transition-all duration-300 hover:-translate-y-1 hover:opacity-90 hover:shadow-lg"
+      >
+        Explore All Poojas
+        <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" />
+      </Link>
+    </div>
   </div>
 </section>
 
@@ -252,6 +262,7 @@ export default function HomePage() {
 
       </div>
     </div>
+    
   </div>
 </section>
 
@@ -310,6 +321,16 @@ export default function HomePage() {
           </div>
         </Link>
       ))}
+    </div>
+    {/* Explore All Poojas Button */}
+    <div className="mt-14 flex justify-center">
+      <Link
+        href="/allpoojas"
+        className="group inline-flex items-center gap-3 rounded-full bg-primary px-8 py-4 font-semibold text-white shadow-lg transition-all duration-300 hover:-translate-y-1 hover:opacity-90 hover:shadow-xl"
+      >
+        Explore All Poojas
+        <ArrowRight className="size-5 transition-transform duration-300 group-hover:translate-x-1" />
+      </Link>
     </div>
   </div>
 </section>
